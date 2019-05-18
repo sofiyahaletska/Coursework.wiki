@@ -28,3 +28,6 @@ __TOC__
  <nowiki>import json </nowiki>
 json - дозволяє кодувати та декодувати дані в зручному форматі.
 json.load - перетворює кодовані дані JSON в об'єкти Python.
+
+<nowiki>import dash </nowiki>
+dash - бібліотека python, яка дозволяє візуалізувати дані у вигляді різноманітних графіків 
