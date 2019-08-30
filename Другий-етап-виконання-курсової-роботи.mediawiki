@@ -83,3 +83,18 @@ __TOC__
 json - дозволяє кодувати та декодувати дані в зручному форматі.
 
 json.load - перетворює кодовані дані JSON в об'єкти Python.
+
+ <nowiki>import requests </nowiki>
+requests - бібліотека, яка фактично є стандартом для створення HTTP-запитів у Python.
+Використовуючи цю бібліотеку, за допомогою такого коду:
+ <nowiki>requests.request(method='GET', url=url, headers=headers)</nowiki>  
+можна зробити запит і як результат отримати відповідь.
+
+ <nowiki>import google.cloud.translate_v3beta1</nowiki>
+google.cloud.translate_v3beta1 - одна з найновіших версій бібліотеки, яка дозволяє перекладати текст.
+Для того, щоб отримати відповідь, потрібно зробити такий запит:
+ <nowiki> google.cloud.translate_v3beta1.TranslationServiceClient().translate_text(parent=google.cloud.translate_v3beta1.TranslationServiceClient().location_path(project_id, location),
+        contents=[text],
+        mime_type='text/plain',  # mime types: text/plain, text/html
+        source_language_code='en-US',
+        target_language_code='uk') </nowiki>
