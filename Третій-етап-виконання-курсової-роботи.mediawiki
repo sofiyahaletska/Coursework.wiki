@@ -34,11 +34,17 @@ Class Dictionary
 
 Dictionary(word, value) - створює екземпляр класу:
 * _repr_() - повертає репрезентацію класу.
-  
 ===Діаграми класів===
 
 Клас Array
 
+[[https://github.com/sofiyahaletska/Coursework/blob/master/Images/Array.jpg]]
+
 Клас DynamicArray
 
+[[https://github.com/sofiyahaletska/Coursework/blob/master/Images/DynamicArray.jpg]]
+
 Клас Dictionary
+
+[[https://github.com/sofiyahaletska/Coursework/blob/master/Images/Dictionary.png]]
+
